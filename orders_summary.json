@@ -1,0 +1,17 @@
+[
+  {
+    "id": "ORD-001",
+    "customer": "Somchai",
+    "net_amount": 1350.0
+  },
+  {
+    "id": "ORD-002",
+    "customer": "Suda",
+    "net_amount": 800.0
+  },
+  {
+    "id": "ORD-003",
+    "customer": "Anan",
+    "net_amount": 2090.0
+  }
+]
